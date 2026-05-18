@@ -1,11 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NAME LENGTH</title>
-</head>
-<body>
+<%- include("./partials/header.ejs") %>
+
     <h1>Enter your names below👇</h1>
     <form action="/namelength" method="post">
        <input type="text" name="fName"placeholder="Enter your First Name">
@@ -13,5 +7,4 @@
        <button type="submit">SUBMIT</button>
 
     </form>
-</body>
-</html>
+<%- include("./partials/footer.ejs") %>
